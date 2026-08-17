@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>企业级 Agent 开发学习路线</title>
+<script>
+/* 自动升级到 HTTPS。http 与 https 属于不同源，localStorage 互不相通，
+   从 http 进入会让已勾选的进度看起来「丢失」。本地 file:// 打开不受影响。 */
+(function(){
+  var h = location.hostname;
+  if(location.protocol === "http:" && h !== "localhost" && !/^127\./.test(h) && h !== "[::1]"){
+    location.replace("https://" + location.host + location.pathname + location.search + location.hash);
+  }
+})();
+</script>
 <style>
 /* ========================================================================
    企业级 Agent 开发学习路线 · 单文件学习面板
